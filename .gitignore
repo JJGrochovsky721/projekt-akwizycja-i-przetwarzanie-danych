@@ -1,0 +1,5 @@
+lorawan.db
+.env
+.venv/
+__pycache__/
+*.py[cod]
